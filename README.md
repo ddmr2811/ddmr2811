@@ -27,14 +27,14 @@ Ahora mismo me interesa sobre todo:
 
 - **danimartin.dev:** webs y sistemas para negocios, con dos clientes reales funcionando.
 - **Neutralpha:** mi producto propio de datos en directo de exchanges.
-- **Mi propio entorno de agentes:** un fork de T3 Code con panel de decisiones y varias máquinas en la misma ventana, y una app propia encima.
+- **Threebot:** contribuyo al proyecto open source de agentes personales sobre T3 Code. Ya me han aceptado cuatro cambios: la hora en cada mensaje, las miniaturas de las imágenes en los borradores y arreglos de la barra de inicio en el móvil y de los menús. La traducción al español está en camino.
 
 ## Proyectos
 
 | Proyecto | Qué es | Temas |
 | --- | --- | --- |
 | [Neutralpha](https://neutralpha.app) | Radar de arbitraje de funding entre exchanges de perpetuos, con bitácora de operaciones, bot de Telegram y app Android. | Trading, datos en directo, Python, React Native |
-| [T3 Code (fork)](https://github.com/ddmr2811/t3code) | Mi versión de T3 Code: panel de decisiones pendientes, estados de cada hilo y varias máquinas en una ventana. | Agentes, TypeScript, Effect |
+| [Threebot](https://github.com/swk-tools/threebot/pulls?q=is%3Apr+author%3Addmr2811) | Contribuciones a la app open source de agentes personales sobre T3 Code: hora en los mensajes, arreglos de interfaz y traducción al español. | Agentes, TypeScript, React |
 | App de administración de fincas | Aplicación integrada con una web multiusos para un despacho de administración de fincas: siniestros, correo, certificados y avisos en un solo sitio. | Next.js, Supabase, automatización |
 | [danimartin.dev](https://danimartin.dev) | Mi web: casos reales, precios cerrados y calculadora. | Web estática, rendimiento, diseño |
 
