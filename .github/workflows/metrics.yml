@@ -1,30 +1,42 @@
-# Gráfica de lenguajes del perfil, contando también los repos privados.
-# Script propio (.github/scripts/lenguajes.py), sin código de terceros con el token.
-# METRICS_TOKEN: token fine-grained de solo lectura (Contents y Metadata). Solo se publican porcentajes.
-name: Lenguajes
+# Imágenes del perfil: contribuciones y lenguajes, contando también los repos privados.
+# Scripts propios (.github/scripts), sin código de terceros con el token.
+# METRICS_TOKEN: token fine-grained de solo lectura (Contents y Metadata), solo para los lenguajes.
+# Solo se publican totales y porcentajes.
+name: Imágenes del perfil
 on:
   schedule:
     - cron: "17 4 * * *"   # una vez al día
   workflow_dispatch:
 permissions:
-  contents: write          # para guardar lenguajes.svg en este repo
+  contents: write          # para guardar las imágenes en este repo
 jobs:
-  lenguajes:
+  imagenes:
     runs-on: ubuntu-latest
     if: github.repository == 'ddmr2811/ddmr2811'
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: true
-      - name: Generar la gráfica
+      - name: Contribuciones
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -I .github/scripts/contribuciones.py > nuevo.svg && mv nuevo.svg contribuciones.svg
+      - name: Lenguajes
+        id: lenguajes
+        continue-on-error: true   # si falla, las contribuciones se guardan igual
         env:
           METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
-        run: python3 -I .github/scripts/lenguajes.py > lenguajes.svg.nuevo && mv lenguajes.svg.nuevo lenguajes.svg
-      - name: Guardar si ha cambiado
+        run: python3 -I .github/scripts/lenguajes.py > nuevo.svg && mv nuevo.svg lenguajes.svg
+      - name: Guardar si han cambiado
         run: |
-          if git diff --quiet -- lenguajes.svg; then echo "Sin cambios"; exit 0; fi
+          git add contribuciones.svg lenguajes.svg
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add lenguajes.svg
-          git commit -m "Gráfica de lenguajes al día"
+          git commit -m "Imágenes del perfil al día"
           git push
+      - name: Avisar si los lenguajes han fallado
+        if: steps.lenguajes.outcome == 'failure'
+        run: |
+          echo "::error::La gráfica de lenguajes no se ha actualizado. Revisa el secreto METRICS_TOKEN."
+          exit 1

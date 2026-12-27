@@ -1,5 +1,7 @@
 """Gráfica de lenguajes del perfil, contando también los repos privados.
 
+Quedan fuera los forks y los repos con el tema «fuera-de-lenguajes» (copias de
+programas ajenos y datos generados).
 Solo lee (token fine-grained: Contents y Metadata en solo lectura) y solo publica
 porcentajes: ni nombres de repos ni código. Biblioteca estándar, sin dependencias.
 Uso: METRICS_TOKEN=... python3 lenguajes.py > lenguajes.svg
@@ -17,9 +19,10 @@ COLORES = {
     "PLpgSQL": "#336790", "Vue": "#41b883", "Kotlin": "#A97BFF", "Swift": "#F05138",
     "Go": "#00ADD8", "Rust": "#dea584", "Dockerfile": "#384d54", "Astro": "#ff5a03",
     "MDX": "#fcb32c", "Svelte": "#ff3e00", "Java": "#b07219", "C#": "#178600",
+    "COBOL": "#8a94ff", "QML": "#44a51c",
 }
 OTROS = "#6e7681"
-MAX = 7
+MAX = 9
 
 
 def pide(ruta):
@@ -43,7 +46,7 @@ def repos():
 def main():
     total = {}
     for r in repos():
-        if r.get("fork"):
+        if r.get("fork") or "fuera-de-lenguajes" in r.get("topics", []):
             continue
         for lang, n in pide(f"/repos/{r['full_name']}/languages").items():
             total[lang] = total.get(lang, 0) + n
