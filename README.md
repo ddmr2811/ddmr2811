@@ -1,62 +1,40 @@
-<p align="center">
-  <a href="https://danimartin.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=600&size=24&duration=2400&pause=700&color=2F6BFF&center=true&vCenter=true&multiline=true&width=760&height=110&lines=Dani+Martin;Automatizo+cosas+para+no+tener+que+hacerlas;Webs+%C2%B7+Agentes+de+IA+%C2%B7+Automatizaciones" alt="Dani Martin · Automatizo cosas para no tener que hacerlas" />
-  </a>
-  <br />
-  <a href="https://danimartin.dev">
-    <img src="https://img.shields.io/badge/Web-danimartin.dev-2F6BFF?style=flat-square&logo=googlechrome&logoColor=white" alt="danimartin.dev" />
-  </a>
-  <a href="https://neutralpha.app">
-    <img src="https://img.shields.io/badge/Producto-neutralpha.app-0A0A0A?style=flat-square&logo=lightning&logoColor=white" alt="neutralpha.app" />
-  </a>
-</p>
+<div align="center">
+<a href="https://danimartin.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/0-0.webp"><img align="top" src="./assets/dia/0-0.webp" width="21.875000%" alt="Dani Martin"></picture></a><a href="#proyectos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/0-1.webp"><img align="top" src="./assets/dia/0-1.webp" width="14.583333%" alt="Proyectos"></picture></a><a href="https://danimartin.dev/sobre-mi/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/0-2.webp"><img align="top" src="./assets/dia/0-2.webp" width="14.791666%" alt="Sobre mí"></picture></a><a href="https://github.com/ddmr2811/arch-tahoe"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/0-3.webp"><img align="top" src="./assets/dia/0-3.webp" width="48.750000%" alt="Arch Linux · Toledo, ES"></picture></a><br><a href="https://github.com/ddmr2811/trazo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/1-0.webp"><img align="top" src="./assets/dia/1-0.webp" width="16.666666%" alt="Trazo"></picture></a><a href="https://github.com/ddmr2811/cobol-pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/1-1.webp"><img align="top" src="./assets/dia/1-1.webp" width="16.666666%" alt="COBOL PDF"></picture></a><a href="https://github.com/ddmr2811/tauri-plugin-ui-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/1-2.webp"><img align="top" src="./assets/dia/1-2.webp" width="16.666666%" alt="UI SDK"></picture></a><a href="https://neutralpha.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/1-3.webp"><img align="top" src="./assets/dia/1-3.webp" width="16.666666%" alt="Neutralpha"></picture></a><a href="https://github.com/ddmr2811/vps-hunter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/1-4.webp"><img align="top" src="./assets/dia/1-4.webp" width="16.666666%" alt="VPS Hunter"></picture></a><a href="https://github.com/ddmr2811/arch-tahoe"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/1-5.webp"><img align="top" src="./assets/dia/1-5.webp" width="16.666666%" alt="Arch Tahoe"></picture></a><br><a href="https://danimartin.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/2-0.webp"><img align="top" src="./assets/dia/2-0.webp" width="56.250000%" alt="Dani Martin · Hago webs y automatizo lo que pasa después"></picture></a><a href="https://danimartin.dev/diseno-web-toledo/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/2-1.webp"><img align="top" src="./assets/dia/2-1.webp" width="43.750000%" alt="Toledo · Diseño web y automatizaciones"></picture></a><br><a href="https://danimartin.dev/trabajos/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/3-0.webp"><img align="top" src="./assets/dia/3-0.webp" width="37.500000%" alt="Trabajos"></picture></a><a href="https://danimartin.dev/automatizaciones/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/3-1.webp"><img align="top" src="./assets/dia/3-1.webp" width="12.500000%" alt="Servicios"></picture></a><a href="https://danimartin.dev/precios/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/3-2.webp"><img align="top" src="./assets/dia/3-2.webp" width="12.500000%" alt="Precios"></picture></a><a href="https://danimartin.dev/contacto/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/noche/3-3.webp"><img align="top" src="./assets/dia/3-3.webp" width="37.500000%" alt="Contacto"></picture></a>
+</div>
 
-## Hola, soy Dani
+# Soy Dani Martin
 
-Desde Toledo hago webs, agentes de IA y automatizaciones para negocios pequeños: clínicas, despachos, gestorías y comercios. Precio cerrado y, antes de pagar, ves la portada de tu web.
+Trabajo desde Toledo. Empecé haciendo la web de un despacho de abogados y acabé programando lo que ocurría después de pulsar «Enviar». Hoy el correo se reparte solo y el equipo puede seguir cada siniestro desde el primer aviso hasta la visita del perito.
 
-Trabajo con un equipo de agentes que yo mismo orquesto: cada proyecto tiene el suyo, revisan su propio código y solo me llaman cuando hace falta una decisión.
-
-Ahora mismo me interesa sobre todo:
-
-- Agentes de IA fiables, que pidan permiso en lo importante y no se inventen nada.
-- Automatizar el trabajo repetitivo de un negocio (correos, citas, facturas) sin que nadie tenga que mirar la pantalla.
-- Herramientas propias para trabajar con muchos agentes a la vez.
-
-## En qué estoy
-
-- **App de administración de fincas:** la aplicación con la que un despacho lleva sus comunidades, recibos, llamadas y siniestros.
-- **[Neutralpha](https://neutralpha.app):** mi producto propio, el funding de 18 exchanges en directo y en un solo sitio.
-- **[danimartin.dev](https://danimartin.dev):** mi web, donde cuento lo que hago y cuánto cuesta.
-- **[Trazo](https://github.com/ddmr2811/trazo):** un lienzo en el que ves a la IA diseñar en directo.
-- **[COBOL PDF](https://github.com/ddmr2811/cobol-pdf):** un lector de PDF escrito en COBOL. Empezó como una broma para competir en [PDF Arena](https://pdf-arena.com/) y se me ha ido un poco de las manos.
+[Ver el caso de Carrobles](https://danimartin.dev/casos/carrobles/) · [Cómo cobro](https://danimartin.dev/precios/) · [Escríbeme](https://danimartin.dev/contacto/)
 
 ## Proyectos
 
-| Proyecto | Qué es | Temas |
-| --- | --- | --- |
-| [Trazo](https://github.com/ddmr2811/trazo) | Lienzo de diseño con IA. Pides cambios en lenguaje natural o editas cada capa, y exportas a HTML y React. | IA, TypeScript, diseño |
-| [COBOL PDF](https://github.com/ddmr2811/cobol-pdf) | Lector de PDF con motor propio en COBOL: interpreta la página y dibuja cada píxel sin usar otro motor. Compite en [PDF Arena](https://pdf-arena.com/). | COBOL, PDF, gráficos |
-| [tauri-plugin-ui-sdk](https://github.com/ddmr2811/tauri-plugin-ui-sdk) | Plugin de Tauri 2 con servidor MCP para que un agente de IA lea y maneje una app de escritorio sin capturas de pantalla. Publicado en crates.io y npm. | Agentes, MCP, Rust, Tauri |
-| [Neutralpha](https://neutralpha.app) | Radar de arbitraje de funding entre 18 exchanges de perpetuos, con bitácora de operaciones, bot de Telegram y app Android. | Trading, datos en directo, Python, React Native |
-| App de administración de fincas | Aplicación de escritorio y web para un despacho: comunidades, recibos y remesas, llamadas, correo y siniestros en un solo sitio. | React, TypeScript, Supabase |
-| [danimartin.dev](https://danimartin.dev) | Mi web: trabajos reales, precios cerrados y la portada de tu web antes de pagar. | Rendimiento, diseño |
-| [Arch Tahoe](https://github.com/ddmr2811/arch-tahoe) | Mi escritorio de Arch Linux inspirado en macOS Tahoe, con Dock de cristal y temas claro y oscuro. | Linux, Hyprland, Quickshell, QML |
-| [vps-hunter](https://github.com/ddmr2811/vps-hunter) | Consulta la API de Hetzner Cloud cada minuto para conseguir servidores agotados. | Python, automatización |
-| [Threebot](https://github.com/swk-tools/threebot/pulls?q=is%3Apr+author%3Addmr2811) | Cinco cambios aceptados en esta app open source de agentes personales sobre T3 Code: la hora en los mensajes, las miniaturas en los borradores y arreglos de interfaz. | Agentes, TypeScript, React |
+**[Trazo](https://github.com/ddmr2811/trazo)** · Un lienzo para diseñar webs con IA. Puedes pedir un cambio, ajustar una capa a mano y exportar el resultado a HTML o React.
 
-## Con qué trabajo
+**[COBOL PDF](https://github.com/ddmr2811/cobol-pdf)** · Empezó como una broma para competir en [PDF Arena](https://pdf-arena.com/). Acabé escribiendo un lector en COBOL que interpreta la página y dibuja cada píxel con su propio motor.
 
-**Lenguajes:** TypeScript, Python, Rust, SQL<br>
-**Web:** Next.js, React, React Native (Expo), HTML y CSS sin frameworks cuando basta<br>
-**Datos y servidores:** Supabase, PostgreSQL, Docker, Dokploy, n8n, Tailscale, Linux<br>
-**Escritorio:** Tauri<br>
-**Agentes:** Claude, Codex, T3 Code, MCP
+**[Arch Tahoe](https://github.com/ddmr2811/arch-tahoe)** · Mi escritorio en Arch Linux, con Hyprland y Quickshell. Las ondas del fondo se dibujan en QML. De aquí sale la idea del escritorio que ves arriba.
 
-## GitHub
+**[tauri-plugin-ui-sdk](https://github.com/ddmr2811/tauri-plugin-ui-sdk)** · Un puente MCP para que un agente pueda leer y manejar una aplicación de escritorio sin depender de capturas de pantalla. [Ver cómo funciona](https://danimartin.dev/open-source/tauri-plugin-ui-sdk/).
 
-<p align="center">
-  <img src="contribuciones.svg" alt="Contribuciones en GitHub durante el último año, semana a semana" />
-  <br /><br />
-  <img src="lenguajes.svg" alt="Lenguajes más usados, contando repos públicos y privados" />
-</p>
+**[Neutralpha](https://neutralpha.app)** · Reúno datos de 18 exchanges para comparar el *funding* de más de 3.000 mercados y recibir avisos por Telegram. [Cómo lo construí](https://danimartin.dev/casos/neutralpha/).
+
+**[VPS Hunter](https://github.com/ddmr2811/vps-hunter)** · Consulta la API de Hetzner Cloud cada minuto para conseguir servidores cuando vuelven a estar disponibles.
+
+## Cómo trabajo con IA
+
+Me interesa saber qué ocurre cuando un agente se equivoca. Si llega la misma factura dos veces, ¿se archiva por duplicado? ¿Qué pasa si falta el nombre del cliente? Empiezo por esas preguntas y decido qué puede hacer el sistema por su cuenta y cuándo tiene que pedir ayuda.
+
+También contribuyo a [Threebot](https://github.com/swk-tools/threebot/pulls?q=is%3Apr+author%3Addmr2811), donde he trabajado en las miniaturas de los borradores y la hora de los mensajes.
+
+<details>
+<summary>Herramientas y actividad en GitHub</summary>
+
+Trabajo con TypeScript, Python, Rust y SQL. Para web y móvil uso React, Next.js y React Native. En escritorio, Tauri y Linux. Para los agentes, T3 Code, Claude, Codex y MCP.
+
+![Contribuciones del último año](contribuciones.svg)
+
+![Lenguajes más usados](lenguajes.svg)
+
+</details>
